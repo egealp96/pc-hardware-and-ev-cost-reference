@@ -1,0 +1,31 @@
+{
+  "updated": "2026-12-23",
+  "sources": [
+    "https://rgbsetups.com",
+    "https://carreveals.com"
+  ],
+  "ev_charging_rates_miles_per_hour": {
+    "level_1_120v": 5,
+    "level_2_240v": 25,
+    "dc_fast_per_30min_miles": "100-200+",
+    "source_url": "https://carreveals.com/ev-hybrid/how-long-does-it-take-to-charge-an-electric-car/"
+  },
+  "aaa_2026_avg_annual_car_ownership_usd": {
+    "amount": 12863,
+    "source_url": "https://carreveals.com/specs-prices/cost-of-owning-a-car/"
+  },
+  "pc_guides": [
+    {
+      "topic": "RX 9060 XT vs RTX 5060 Ti 16GB (1440p)",
+      "url": "https://rgbsetups.com/gpus/rx-9060-xt-vs-rtx-5060-ti-16gb/"
+    },
+    {
+      "topic": "1440p 144 Hz vs 4K 60 Hz Monitors",
+      "url": "https://rgbsetups.com/monitors/1440p-144hz-vs-4k-60hz/"
+    },
+    {
+      "topic": "120 x 60 cm Gaming Desk Layouts",
+      "url": "https://rgbsetups.com/desk-setups/small-gaming-desk-120x60/"
+    }
+  ]
+}
