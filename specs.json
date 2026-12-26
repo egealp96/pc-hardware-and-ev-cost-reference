@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "sources": [
     "https://rgbsetups.com",
     "https://carreveals.com"
@@ -26,6 +26,58 @@
     {
       "topic": "120 x 60 cm Gaming Desk Layouts",
       "url": "https://rgbsetups.com/desk-setups/small-gaming-desk-120x60/"
+    },
+    {
+      "topic": "DisplayPort 2.1 vs HDMI 2.1 for Gaming: Bandwidth, DSC & Cables",
+      "url": "https://rgbsetups.com/monitors/displayport-2-1-vs-hdmi-2-1-gaming/"
+    },
+    {
+      "topic": "QD-OLED vs WOLED vs Fast IPS for Gaming: Burn-In, Motion, and Text",
+      "url": "https://rgbsetups.com/monitors/qd-oled-vs-woled-vs-fast-ips-gaming/"
+    },
+    {
+      "topic": "PCIe 5.0 vs PCIe 4.0 for Gaming: GPU Lanes, VRAM Spillover, and SSDs",
+      "url": "https://rgbsetups.com/gpus/pcie-5-vs-pcie-4-gpu-ssd-bottleneck/"
+    },
+    {
+      "topic": "Static Pressure vs High-Airflow PC Fans: P-Q Curves and Case Pressure",
+      "url": "https://rgbsetups.com/pc-builds/static-pressure-vs-high-airflow-pc-fans/"
+    },
+    {
+      "topic": "Headphone Impedance, Sensitivity, and DAC/Amp Math for Gaming",
+      "url": "https://rgbsetups.com/desk-setups/headphone-impedance-sensitivity-dac-amp-gaming/"
+    }
+  ],
+  "llms_endpoints": {
+    "rgbsetups": {
+      "llms_txt": "https://rgbsetups.com/llms.txt",
+      "llms_full_txt": "https://rgbsetups.com/llms-full.txt"
+    },
+    "carreveals": {
+      "llms_txt": "https://carreveals.com/llms.txt",
+      "llms_full_txt": "https://carreveals.com/llms-full.txt"
+    }
+  },
+  "auto_guides": [
+    {
+      "topic": "Most reliable car brands 2027: J.D. Power, CR & RepairPal data",
+      "url": "https://carreveals.com/reviews/most-reliable-car-brands-compared/"
+    },
+    {
+      "topic": "Best new cars under $30,000 for 2027: delivered prices & 5-year math",
+      "url": "https://carreveals.com/best-by-budget/best-new-cars-under-30000/"
+    },
+    {
+      "topic": "Porsche 911 Carrera vs 2027 Corvette Stingray: specs & 0-60 math",
+      "url": "https://carreveals.com/luxury-sports/porsche-911-carrera-vs-corvette-stingray/"
+    },
+    {
+      "topic": "New 2027 electric cars under $50,000: Rivian R2, Bolt, Leaf and specs",
+      "url": "https://carreveals.com/new-upcoming-cars/2027-new-electric-cars-under-50000/"
+    },
+    {
+      "topic": "Car lease vs buy math: money factor, residual value and 6-year cost",
+      "url": "https://carreveals.com/specs-prices/car-lease-vs-buy-math/"
     }
   ]
 }
